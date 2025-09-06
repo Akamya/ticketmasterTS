@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="Taylor Swift's The Eras Tour in Paris" />
+
+    <!-- Always include this line of code!!! -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="img/tm.png" />
+    <link rel="apple-touch-icon" href="img/tm.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script
+      defer
+      src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+
+    <title>Ticketmaster &mdash; Taylor Swift</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#">
+        <img class="logo" alt="ticketmaster logo" src="img/ticketmaster.png" />
+      </a>
+
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="#pricing">Tickets</a></li>
+          <li>
+            <a class="main-nav-link" href="#hotels">Hotels</a>
+          </li>
+          <li>
+            <a class="main-nav-link" href="#testimonials">Testimonials</a>
+          </li>
+          <li>
+            <a class="main-nav-link nav-cta" href="#cta">Sign up</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-hero">
+        <div class="hero">
+          <div class="hero-text-box">
+            <h1 class="heading-primary">TAYLOR SWIFT</h1>
+            <h1 class="heading-primary">THE ERAS TOUR</h1>
+            <p class="hero-description">
+              “Taylor Swift’s The Eras Tour kickoff was a three-hour
+              career-spanning victory lap, a nostalgic extravaganza, and a
+              greatest hits concert from an artist in her prime.”
+            </p>
+            <p class="testimonial-name" id="rollingstone">- Rolling Stone</p>
+            <a href="#cta" class="btn btn--full margin-right-sm"
+              >Create an alert</a
+            >
+
+            <div class="delivered-meals">
+              <div class="delivered-imgs">
+                <img src="img/customers/customer-1.jpg" alt="Customer photo" />
+                <img src="img/customers/customer-2.jpg" alt="Customer photo" />
+                <img src="img/customers/customer-3.jpg" alt="Customer photo" />
+                <img src="img/customers/customer-4.jpg" alt="Customer photo" />
+                <img src="img/customers/customer-5.jpg" alt="Customer photo" />
+                <img src="img/customers/customer-6.jpg" alt="Customer photo" />
+              </div>
+              <p class="delivered-text">
+                <span>70,000+</span> subscription for this event
+              </p>
+            </div>
+          </div>
+          <div class="hero-img-box">
+            <picture>
+              <!-- <source srcset="img/hero.webp" type="image/webp" />
+              <source srcset="img-min.png" type="image/png" /> -->
+
+              <img
+                src="img/taylorswift.png"
+                class="hero-img"
+                alt="Woman enjoying food, meals in storage container, and food bowls on a table"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-featured">
+        <div class="container">
+          <h2 class="heading-featured-in">Quality of Engagement</h2>
+          <div class="logos">
+            <div class="logoss">
+              <ion-icon name="ticket-outline" class="logosss"></ion-icon>
+              <p>100% Official Ticketing</p>
+            </div>
+            <div class="logoss">
+              <ion-icon name="lock-closed-outline" class="logosss"></ion-icon>
+              <p>100% Secure Payment (Secure Internet Payment Services)</p>
+            </div>
+            <div class="logoss" class="logosss">
+              <img src="img/verifiedreviewslogo.png" alt="Verified Reviews" />
+              <img src="img/verifiedopinions.png" alt="Verified Reviews" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pricing" id="pricing">
+        <div class="container">
+          <span class="subheading">Pricing</span>
+          <h2 class="heading-secondary">Get your tickets right now!</h2>
+        </div>
+
+        <div class="container grid grid--2-cols margin-bottom-md">
+          <div class="pricing-plan pricing-plan--starter">
+            <header class="plan-header">
+              <p class="plan-name">Regular</p>
+              <p class="plan-price"><span>$</span>79.99</p>
+              <p class="plan-text">JUL 4 2024 / La Défense Arena, Paris</p>
+            </header>
+            <img src="img/ticket.jpg" alt="TS" class="ticketpic" />
+            <div class="plan-sing-up">
+              <a href="#" class="btn btn--full">Find tickets</a>
+            </div>
+          </div>
+
+          <div class="pricing-plan pricing-plan--complete">
+            <header class="plan-header">
+              <p class="plan-name">VIP</p>
+              <p class="plan-price"><span>$</span>649</p>
+              <p class="plan-text">JUL 4 2024 / La Défense Arena, Paris</p>
+            </header>
+            <img
+              src="img/ticket.jpg"
+              alt="TS"
+              class="ticketpic"
+              id="ticketpic1"
+            />
+            <div class="plan-sing-up">
+              <a href="#" class="btn btn--full">Find tickets</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="container grid">
+          <aside class="plan-details">
+            Tickets are not refundable. Please find ticket details below:
+          </aside>
+        </div>
+
+        <div class="container grid grid--4-cols">
+          <div class="feature">
+            <ion-icon class="feature-icon" name="ticket-outline"></ion-icon>
+            <p class="feature-title">Ticket sales</p>
+            <p class="feature-text">
+              Ticket sales start on July 12 at 2 p.m. Tickets are sold on a
+              first come, first served basis while supplies last.
+            </p>
+          </div>
+          <div class="feature">
+            <ion-icon class="feature-icon" name="location-outline"></ion-icon>
+            <p class="feature-title">Place options</p>
+            <ul class="feature-text">
+              <li>Front Standing</li>
+              <li>General Admission Standing</li>
+              <li>Reserved Seating</li>
+              <li>Side View</li>
+            </ul>
+          </div>
+          <div class="feature">
+            <ion-icon class="feature-icon" name="card-outline"></ion-icon>
+            <p class="feature-title">Payment methods</p>
+            <ul class="feature-text">
+              <li>Credit Card</li>
+              <li>PayPal</li>
+              <li>Klarna</li>
+              <li>Ticketmaster gift card</li>
+            </ul>
+          </div>
+          <div class="feature">
+            <ion-icon
+              class="feature-icon"
+              name="paper-plane-outline"
+            ></ion-icon>
+            <p class="feature-title">Delivery methods</p>
+            <p class="feature-text">
+              Only mobile tickets are available for this event.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-meals" id="hotels">
+        <div class="container center-text">
+          <span class="subheading">Hotels near your event</span>
+          <h2 class="heading-secondary">
+            Arranging your stay has never been simpler!
+          </h2>
+        </div>
+
+        <div class="container grid grid--3-cols margin-bottom-md">
+          <div class="meal">
+            <img
+              src="img/hotelparis1.jpg"
+              class="meal-img"
+              alt="B&B HOTEL Paris 17 Batignolles"
+            />
+            <div class="meal-content">
+              <div class="meal-tags"></div>
+              <p class="meal-title">B&B HOTEL</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="bed-outline"></ion-icon>
+                  <span>From<strong> 92.76€</strong> per night</span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon
+                    class="meal-icon"
+                    name="location-outline"
+                  ></ion-icon>
+                  <span>Near the <strong> subway</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+                  <span><strong>7.9</strong> rating (10 759)</span>
+                </li>
+                <button class="btn btn--full margin-right-sm" id="btnhotel">
+                  Check availability
+                </button>
+              </ul>
+            </div>
+          </div>
+
+          <div class="meal">
+            <img
+              src="img/hotelparis2.jpg"
+              class="meal-img"
+              alt="Grand Hotel Dore"
+            />
+            <div class="meal-content">
+              <div class="meal-tags"></div>
+              <p class="meal-title">Grand Hotel Dore</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="bed-outline"></ion-icon>
+                  <span>From<strong> 99.50€</strong> per night</span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="car-outline"></ion-icon>
+                  <span><strong>Free parking</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+                  <span><strong>8.2</strong> rating (835)</span>
+                </li>
+                <button class="btn btn--full margin-right-sm" id="btnhotel">
+                  Check availability
+                </button>
+              </ul>
+            </div>
+          </div>
+
+          <div class="meal">
+            <img
+              src="img/hotelparis3.jpg"
+              class="meal-img"
+              alt="Juliana Hotel Paris"
+            />
+            <div class="meal-content">
+              <div class="meal-tags"></div>
+              <p class="meal-title">Juliana Hotel Paris</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="bed-outline"></ion-icon>
+                  <span>From<strong> 235€</strong> per night</span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon
+                    class="meal-icon"
+                    name="location-outline"
+                  ></ion-icon>
+                  <span>Centered in <strong> Paris</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+                  <span><strong>8.5</strong> rating (350)</span>
+                </li>
+                <button class="btn btn--full margin-right-sm" id="btnhotel">
+                  Check availability
+                </button>
+              </ul>
+            </div>
+          </div>
+
+          <div class="container all-recipes">
+            <a href="#" class="link">More hotels &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cta" id="cta">
+        <div class="container">
+          <div class="cta">
+            <div class="cta-text-box">
+              <h2 class="heading-secondary">Presales subscription now!</h2>
+              <p class="cta-text">
+                The selected registrants to receive a code for Taylor Swift's
+                "The Eras Tour" will have the option to access tickets for all
+                the scheduled sessions in Paris.
+              </p>
+
+              <form class="cta-form" name="sign-up" data-netlify="true">
+                <div>
+                  <label for="full-name">Full Name</label>
+                  <input
+                    id="full-name"
+                    type="text"
+                    placeholder="John Smith"
+                    name="full-name"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="email">Email address</label>
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="me@example.com"
+                    name="email"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="select-where">Where did you hear from us?</label>
+                  <select id="select-where" name="select-where" required>
+                    <option value="">Please choose one option:</option>
+                    <option value="friends">Friends and family</option>
+                    <option value="youtube">YouTube video</option>
+                    <option value="podcast">Podcast</option>
+                    <option value="ad">Facebook ad</option>
+                    <option value="others">Others</option>
+                  </select>
+                </div>
+
+                <button class="btn btn--form">Sign up now</button>
+
+                <!-- <input type="checkbox" />
+                <input type="number" /> -->
+              </form>
+            </div>
+            <div
+              class="cta-img-box"
+              role="img"
+              aria-label="Woman enjoying food"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-testimonials" id="testimonials">
+        <div class="testimonials-container">
+          <span class="subheading">Testimonials</span>
+          <h2 class="heading-secondary">Share us your tour experience!</h2>
+
+          <div class="testimonials">
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Dave Bryson"
+                src="img/customers/customer-6.jpg"
+              />
+              <blockquote class="testimonial-text">
+                Taylor Swift’s Eras Tour is the most impressive stadium show
+                ever conceived.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Laila Williams</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Ben Hadley"
+                src="img/customers/customer-1.jpg"
+              />
+              <blockquote class="testimonial-text">
+                After five years away, Taylor Swift returned with one of the
+                most ambitious, spectacular and charming stadium pop shows ever
+                seen.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Stephanie Lobaton</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Steve Miller"
+                src="img/customers/customer-3.jpg"
+              />
+              <blockquote class="testimonial-text">
+                ... the Eras Tour is a pop genius at the top of her game. We are
+                living in the Taylor Swift Era
+              </blockquote>
+              <p class="testimonial-name">&mdash; Sara Miller</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Hannah Johnson"
+                src="img/customers/hannah.jpg"
+              />
+              <blockquote class="testimonial-text">
+                The concert was also a showcase of the range and versatility
+                that have made Swift the most successful singer-songwriter in an
+                age defined by hip-hop.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Rosa Smith</p>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+            <!-- <figcaption>Caption</figcaption> -->
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit1.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit3.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit2.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit4.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit5.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit6.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit7.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit8.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit9.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit10.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/insta/outfit11.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container grid grid--footer">
+        <div class="logo-col">
+          <a href="#" class="footer-logo">
+            <img class="logo" alt="Omnifood logo" src="img/ticketmaster.png" />
+          </a>
+
+          <ul class="social-links">
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-twitter"></ion-icon
+              ></a>
+            </li>
+          </ul>
+
+          <p class="copyright">
+            Copyright &copy; <span class="year">2027</span> by Elodie Langlet,
+            Inc. All rights reserved.
+          </p>
+        </div>
+
+        <div class="address-col">
+          <p class="footer-heading">Contact us</p>
+          <address class="contacts">
+            <p class="address">
+              1, Rue du Faubourg Saint-Denis, 75010 Paris, France
+            </p>
+            <p>
+              <a class="footer-link" href="tel:01 42 86 15 30">01 42 86 15 30</a
+              ><br />
+              <a class="footer-link" href="mailto:hello@ticketmaster.com"
+                >hello@ticketmaster.com</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Account</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Create account</a></li>
+            <li><a class="footer-link" href="#">Sign in</a></li>
+            <li><a class="footer-link" href="#">iOS app</a></li>
+            <li><a class="footer-link" href="#">Android app</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">About us</a></li>
+            <li><a class="footer-link" href="#">For Business</a></li>
+            <li><a class="footer-link" href="#">Cooking partners</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Resources</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Recipe directory </a></li>
+            <li><a class="footer-link" href="#">Help center</a></li>
+            <li><a class="footer-link" href="#">Privacy & terms</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
